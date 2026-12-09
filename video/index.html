@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ojo Clínico · Primaria y Urgencias en tu bolsillo</title>
+<meta name="description" content="Protocolos de Atención Primaria y Urgencias actualizados, con su fuente. Para profesionales sanitarios.">
+<meta property="og:title" content="Ojo Clínico · Primaria y Urgencias en tu bolsillo">
+<meta property="og:description" content="191 temas, 81 escalas y un buscador que te muestra el párrafo exacto de la guía. Sin anuncios.">
+<meta property="og:image" content="https://ojoclinico.eu/video/poster.jpg">
+<meta property="og:url" content="https://ojoclinico.eu/video/">
+<meta property="og:type" content="video.other">
+<meta property="og:video" content="https://ojoclinico.eu/video/ojo-clinico.mp4">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#0A1640;color:#fff;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:16px}
+.wrap{position:relative;width:min(100%,calc((100dvh - 150px)*9/16));aspect-ratio:9/16;border-radius:22px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#000}
+video{width:100%;height:100%;display:block;object-fit:cover}
+.sound{position:absolute;top:12px;right:12px;border:0;border-radius:999px;padding:10px 14px;font:600 14px inherit;background:rgba(0,0,0,.55);color:#fff;cursor:pointer}
+.end{position:absolute;left:18%;right:18%;top:59%;height:10%;border-radius:999px;display:none}
+.end.on{display:block}
+.cta{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#1D4ED8;text-decoration:none;font-weight:800;font-size:19px;padding:15px 30px;border-radius:999px;box-shadow:0 10px 30px rgba(29,78,216,.45)}
+details.inst{max-width:420px;width:100%;background:rgba(255,255,255,.07);border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.45;color:#DCE5FF}
+summary{cursor:pointer;font-weight:700}
+details.inst p{margin-top:8px}
+small{color:#9DB0E6;font-size:12px;text-align:center;max-width:420px;line-height:1.4}
+</style>
+</head>
+<body>
+<main>
+  <div class="wrap">
+    <video id="v" src="ojo-clinico.mp4" poster="poster.jpg" autoplay muted playsinline></video>
+    <button class="sound" id="s" type="button">🔊 Activar sonido</button>
+    <a class="end" id="e" href="https://ojoclinico.eu/" aria-label="Abrir ojoclinico.eu"></a>
+  </div>
+  <a class="cta" href="https://ojoclinico.eu/">Abrir ojoclinico.eu →</a>
+  <details class="inst"><summary>¿Cómo la instalo como app?</summary>
+    <p><b>Android (Chrome):</b> abre ojoclinico.eu, pulsa el menú ⋮ y elige «Instalar aplicación» o «Añadir a pantalla de inicio».</p>
+    <p><b>iPhone (Safari):</b> abre ojoclinico.eu, pulsa Compartir y elige «Añadir a pantalla de inicio».</p>
+    <p>Aparecerá el icono de Ojo Clínico junto a tus apps.</p>
+  </details>
+  <small>Para profesionales sanitarios. Obra de consulta: no es una herramienta de diagnóstico.</small>
+</main>
+<script>
+const v=document.getElementById('v'),s=document.getElementById('s'),e=document.getElementById('e');
+s.onclick=()=>{v.muted=false;v.currentTime=0;v.play();s.style.display='none';};
+// En los últimos segundos, el botón del vídeo («ojoclinico.eu →») se puede pulsar.
+v.addEventListener('timeupdate',()=>e.classList.toggle('on',v.currentTime>=v.duration-4.6));
+v.addEventListener('ended',()=>e.classList.add('on'));
+v.addEventListener('click',()=>{ if(v.paused) v.play(); });
+</script>
+</body>
+</html>
