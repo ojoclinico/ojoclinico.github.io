@@ -1,5 +1,5 @@
 // Service worker de Ojo Clínico (versión web): permite instalarla y usarla sin conexión.
-const VERSION = '1796907991060';
+const VERSION = '1796908481656';
 const CACHE = 'ojo-clinico-' + VERSION;
 const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
 // Código, fuentes e iconos de esta versión (lo rellena scripts/web-pwa.js al compilar). Se guardan en la
