@@ -45,7 +45,7 @@
       ]
     },
     {
-      "name": "Urgencias pediátricas por peso",
+      "name": "Pediatría: tablas por peso",
       "short_name": "Pediatría",
       "url": "/pediatria?tab=urg",
       "icons": [
@@ -60,18 +60,6 @@
       "name": "Algoritmos visuales",
       "short_name": "Algoritmos",
       "url": "/algoritmos",
-      "icons": [
-        {
-          "src": "/icon-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
-      "name": "Perfusiones de urgencias",
-      "short_name": "Perfusiones",
-      "url": "/calculadora/perfusion",
       "icons": [
         {
           "src": "/icon-192.png",
